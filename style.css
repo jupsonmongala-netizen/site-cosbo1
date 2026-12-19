@@ -1,0 +1,680 @@
+
+/* STYLE GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* EN-TETE */
+header {
+    background-color: #12345a;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+/* MENU */
+nav {
+    background-color: #e5ad35;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: #12345a;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+/* CONTENU */
+main {
+    text-align: center;
+    padding: 100px 20px;
+    min-height: 400px;
+}
+
+main h2 {
+    color: #12345a;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+main p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+/* PIED DE PAGE */
+footer {
+    background-color: #12345a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+/* SECTION OPTIONS */
+
+.options {
+    padding: 80px 8%;
+    background: #ffffff;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title span {
+    color: #e5ad35;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-title h2 {
+    color: #12345a;
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.section-title p {
+    color: #666;
+}
+
+.options-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.option-card {
+    background: #f4f6f9;
+    padding: 35px;
+    border-radius: 10px;
+    border-left: 5px solid #e5ad35;
+    transition: 0.3s;
+}
+
+.option-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+.option-card h3 {
+    color: #12345a;
+    margin-bottom: 15px;
+}
+
+.option-card p {
+    line-height: 1.7;
+    color: #555;
+}
+
+@media (max-width: 600px) {
+    .options-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* SECTION SERVICES */
+
+.services {
+    padding: 80px 8%;
+    background: #f4f6f9;
+}
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: white;
+    padding: 35px 25px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.service-icon {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    color: #12345a;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #666;
+    line-height: 1.7;
+}
+
+@media (max-width: 800px) {
+    .services-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .services-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* SECTION A PROPOS */
+
+.about {
+    padding: 90px 8%;
+    background: white;
+}
+
+.about-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.about-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.about-label {
+    color: #e5ad35;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.about-content h2 {
+    color: #12345a;
+    font-size: 32px;
+    margin: 20px 0;
+    line-height: 1.4;
+}
+
+.about-content p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.about-values {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.about-values div {
+    padding: 20px;
+    background: #f4f6f9;
+    border-left: 4px solid #e5ad35;
+    border-radius: 6px;
+}
+
+.about-values h3 {
+    color: #12345a;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 800px) {
+    .about-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about-values {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* GALERIE PHOTOS COSBO */
+.gallery {
+    padding: 80px 8%;
+    background: #f5f7fa;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.gallery-container img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+    transition: transform 0.4s ease;
+}
+
+.gallery-container img:hover {
+    transform: scale(1.03);
+}
+
+@media (max-width: 768px) {
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-container img {
+        height: 250px;
+    }
+}
+
+/* SECTION CONTACT COSBO */
+.contact {
+    padding: 80px 8%;
+    background: #ffffff;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.contact-card {
+    background: #f5f7fa;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    border-bottom: 4px solid #d4a017;
+    transition: 0.3s;
+}
+
+.contact-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.contact-card h3 {
+    color: #12345a;
+    margin-bottom: 15px;
+}
+
+.contact-card p {
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.contact-btn {
+    display: inline-block;
+    background: #12345a;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-btn:hover {
+    background: #d4a017;
+    color: #12345a;
+}
+
+@media (max-width: 768px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* MENU DE NAVIGATION PROFESSIONNEL */
+html {
+    scroll-behavior: smooth;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #12345a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 18px 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 16px;
+    font-weight: 600;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    background: #d4a017;
+    color: #12345a;
+}
+
+/* BARRE SUPERIEURE COSBO */
+.top-bar {
+    background: #0b2540;
+    color: white;
+    padding: 12px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 13px;
+}
+
+.top-info {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.top-contact {
+    color: #d4a017;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .top-bar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .top-info {
+        justify-content: center;
+    }
+}
+
+/* EN-TETE ET LOGO COSBO */
+.site-header {
+    background: #ffffff;
+    padding: 25px 8%;
+    border-bottom: 3px solid #d4a017;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo-placeholder {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    background: #12345a;
+    color: #d4a017;
+    border: 3px solid #d4a017;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.school-name h1 {
+    color: #12345a;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.school-name p {
+    color: #b38616;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+@media (max-width: 600px) {
+    .logo-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .school-name h1 {
+        font-size: 19px;
+    }
+}
+
+/* PIED DE PAGE PROFESSIONNEL COSBO */
+.footer {
+    background: #0b2540;
+    color: white;
+    padding: 60px 8% 20px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-column h2 {
+    color: #d4a017;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.footer-column h3 {
+    color: #d4a017;
+    margin-bottom: 18px;
+}
+
+.footer-column p {
+    color: #dce3eb;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.footer-column a {
+    display: block;
+    color: #dce3eb;
+    text-decoration: none;
+    margin-bottom: 12px;
+    transition: 0.3s;
+}
+
+.footer-column a:hover {
+    color: #d4a017;
+    padding-left: 5px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.2);
+    padding-top: 20px;
+    text-align: center;
+    color: #cbd5e1;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
+
+/* MENU COSBO AVEC INFORMATIONS */
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #0e2f52;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 12px 5%;
+    gap: 12px;
+}
+
+nav::before {
+    content: "📍 Mankanza | ✉ cosbo@gmail.com";
+    color: white;
+    font-size: 12px;
+    margin-right: auto;
+}
+
+nav::after {
+    content: "📱 0816062394";
+    color: #d4a017;
+    font-size: 12px;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 12px;
+    font-weight: 600;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #d4a017;
+    color: #0b2540;
+}
+
+@media (max-width: 900px) {
+    nav {
+        justify-content: center;
+    }
+
+    nav::before {
+        width: 100%;
+        text-align: center;
+    }
+
+    nav::after {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* ADAPTATION DU SITE AUX TELEPHONES */
+@media screen and (max-width: 600px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 5px;
+        padding: 12px;
+    }
+
+    nav a {
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero {
+        padding: 45px 6%;
+        min-height: 400px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .options-container,
+    .services-container,
+    .gallery-container,
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about-container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* BOUTON WHATSAPP FLOTTANT */
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 2000;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    padding: 15px 22px;
+    border-radius: 50px;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.25);
+    transition: 0.3s;
+}
+
+.whatsapp-float:hover {
+    background: #128C7E;
+    transform: translateY(-5px);
+}
+/* BOUTON RETOUR EN HAUT */
+.back-to-top {
+    position: fixed;
+    bottom: 90px;
+    right: 30px;
+    width: 45px;
+    height: 45px;
+    background: #12345a;
+    color: #d4a017;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 28px;
+    font-weight: bold;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    z-index: 1999;
+    transition: 0.3s;
+}
+
+.back-to-top:hover {
+    background: #d4a017;
+    color: #12345a;
+    transform: translateY(-5px);
+}
